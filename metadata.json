@@ -1,0 +1,8 @@
+
+{
+  "name": "LuxeLens - High-End Real Estate Photography",
+  "description": "A premium web presence for luxury real estate photography, featuring AI-powered property consulting and elegant portfolio showcases.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
